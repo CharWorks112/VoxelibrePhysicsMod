@@ -1,0 +1,64 @@
+[Player Voxelibre Physics API]
+
+# Gravity used by ragdolls (nodes/s^2). Defaults to the world's movement_gravity (9.81).
+player_voxelibre_physics_api.gravity (Gravity) float 9.81 0 100
+
+# Solver iterations per step. More = stiffer joints, but more CPU.
+player_voxelibre_physics_api.iterations (Solver iterations) int 8 3 30
+
+# How strongly bodies slow down when sliding over the ground (1/s).
+player_voxelibre_physics_api.friction (Ground friction) float 7 0 50
+
+# Bounciness on impact (0 = dead, 0.5 = rubber ragdoll).
+player_voxelibre_physics_api.bounce (Bounce) float 0.15 0 1
+
+# Air resistance (1/s).
+player_voxelibre_physics_api.air_drag (Air drag) float 0.12 0 5
+
+# How hard a ragdolling player topples forward in the direction they face (nodes/s at head height).
+player_voxelibre_physics_api.topple_speed (Topple speed) float 2.0 0 20
+
+# Multiplier for the knockback when a ragdoll/clone is punched.
+player_voxelibre_physics_api.punch_force (Punch force) float 1.0 0 10
+
+# Ragdolling players take fall damage when the body hits the ground hard.
+player_voxelibre_physics_api.fall_damage (Ragdoll fall damage) bool true
+
+# Multiplier for that fall damage.
+player_voxelibre_physics_api.fall_damage_scale (Fall damage scale) float 1.0 0 10
+
+# Let resting ragdolls sleep (huge CPU saver).
+player_voxelibre_physics_api.sleep (Allow sleeping) bool true
+
+# Maximum clones per player (/ragdollclone create).
+player_voxelibre_physics_api.max_clones (Max clones per player) int 5 1 50
+
+# Clones disappear after this many seconds (0 = never, until removed).
+player_voxelibre_physics_api.clone_lifetime (Clone lifetime) float 0 0 86400
+
+# Remove a player's clones when they leave.
+player_voxelibre_physics_api.remove_clones_on_leave (Remove clones on leave) bool true
+
+# Require the 'ragdoll' privilege for /ragdoll and /ragdollclone.
+player_voxelibre_physics_api.require_priv (Require ragdoll privilege) bool false
+
+# Block digging/placing/punching while you are a ragdoll.
+player_voxelibre_physics_api.block_interaction (Block interaction while ragdoll) bool true
+
+# Optionally hold a key to get up from a ragdoll (in addition to /ragdoll).
+player_voxelibre_physics_api.getup_key (Get-up key) enum none none,jump,sneak
+
+# Hold right-click on a ragdoll body part to drag it (let go to throw).
+player_voxelibre_physics_api.drag (Drag ragdolls with right-click) bool true
+
+# Allow dragging ragdolled players (not only clones/corpses).
+player_voxelibre_physics_api.drag_players (Drag ragdolled players) bool true
+
+# Seconds you must hold right-click before dragging starts (so a quick click stays a click).
+player_voxelibre_physics_api.drag_delay (Drag hold delay) float 0.25 0 2
+
+# How far away you can grab / hold ragdolls (nodes).
+player_voxelibre_physics_api.drag_range (Drag range) float 6 2 20
+
+# How strongly the dragged part follows your look point (0..1).
+player_voxelibre_physics_api.drag_strength (Drag strength) float 0.35 0.05 1
